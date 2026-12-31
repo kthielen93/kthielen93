@@ -8,7 +8,7 @@ I'm a software developer in Munich 🇩🇪, focused on 3D city models 🏙️ a
 
 I'm also a big fan of Three.js and CesiumJS, which has let me turn my work into 3D visuals that other people can explore. Other things I nerd out about: SensorThings (for smart cities, but also for my own personal lab, which is my smart home), geography and history :^)
 
-🎓 M.Sc. Environmental Engineering, TUM · 💬 Spanish, English and German
+🎓 M.Sc. Environmental Engineering, TUM · 💬 English, Spanish and German...and a little bit of French
 
 ## 🔭 I'm currently working on
 
